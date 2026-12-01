@@ -1,0 +1,61 @@
+perfil,n,algoritmo,tempo_medio_ns,comparacoes,trocas,M_adotado
+aleatorio,1000,tradicional,34549,12878,2596,50
+aleatorio,1000,hibrido,29301,15623,9437,50
+aleatorio,1000,hibrido+mediana,30715,15668,9585,50
+aleatorio,5000,tradicional,274577,81673,15619,50
+aleatorio,5000,hibrido,225136,92896,47548,50
+aleatorio,5000,hibrido+mediana,238158,86946,49110,50
+aleatorio,10000,tradicional,604095,184654,33422,50
+aleatorio,10000,hibrido,511732,208197,97864,50
+aleatorio,10000,hibrido+mediana,508060,194201,99597,50
+aleatorio,50000,tradicional,3643374,976748,200129,50
+aleatorio,50000,hibrido,3122394,1101574,518719,50
+aleatorio,50000,hibrido+mediana,3374406,1137183,532310,50
+ordenado,1000,tradicional,8970,9009,511,50
+ordenado,1000,hibrido,5728,5942,31,50
+ordenado,1000,hibrido+mediana,5816,6035,31,50
+ordenado,5000,tradicional,54660,57726,2952,50
+ordenado,5000,hibrido,34887,39752,127,50
+ordenado,5000,hibrido+mediana,34959,40133,127,50
+ordenado,10000,tradicional,116484,125439,5904,50
+ordenado,10000,hibrido,75319,89497,255,50
+ordenado,10000,hibrido+mediana,76035,90262,255,50
+ordenado,50000,tradicional,754572,750015,32767,50
+ordenado,50000,hibrido,435321,547963,1023,50
+ordenado,50000,hibrido+mediana,435095,551032,1023,50
+inverso,1000,tradicional,10795,9016,1010,50
+inverso,1000,hibrido,7348,5946,530,50
+inverso,1000,hibrido+mediana,7502,6039,530,50
+inverso,5000,tradicional,66849,57738,5452,50
+inverso,5000,hibrido,48584,39758,2626,50
+inverso,5000,hibrido+mediana,50348,40139,2626,50
+inverso,10000,tradicional,177262,125452,10904,50
+inverso,10000,hibrido,114476,89504,5254,50
+inverso,10000,hibrido+mediana,111032,90269,5254,50
+inverso,50000,tradicional,918416,750028,57766,50
+inverso,50000,hibrido,483831,547972,26022,50
+inverso,50000,hibrido+mediana,510014,551041,26022,50
+repetidos,1000,tradicional,29371,10060,3847,50
+repetidos,1000,hibrido,20783,7640,2844,50
+repetidos,1000,hibrido+mediana,20455,7515,2697,50
+repetidos,5000,tradicional,157167,66656,24887,50
+repetidos,5000,hibrido,111938,49305,14406,50
+repetidos,5000,hibrido+mediana,113790,48403,14798,50
+repetidos,10000,tradicional,344878,136230,55106,50
+repetidos,10000,hibrido,254319,100986,33343,50
+repetidos,10000,hibrido+mediana,255507,97095,32832,50
+repetidos,50000,tradicional,2005078,782336,332510,50
+repetidos,50000,hibrido,1607360,595671,215715,50
+repetidos,50000,hibrido+mediana,1470246,610896,217442,50
+pior caso,1000,tradicional,345950,502492,999,50
+pior caso,1000,hibrido,330595,501609,1336,50
+pior caso,1000,hibrido+mediana,13798,9055,3412,50
+pior caso,5000,tradicional,8476195,12512492,4999,50
+pior caso,5000,hibrido,8395619,12511609,5336,50
+pior caso,5000,hibrido+mediana,100283,55196,13981,50
+pior caso,10000,tradicional,33012655,50024992,9999,50
+pior caso,10000,hibrido,32346267,50024109,10336,50
+pior caso,10000,hibrido+mediana,168568,166594,21032,50
+pior caso,50000,tradicional,833296721,1250124992,49999,50
+pior caso,50000,hibrido,825175711,1250124109,50336,50
+pior caso,50000,hibrido+mediana,984402,860437,149207,50
